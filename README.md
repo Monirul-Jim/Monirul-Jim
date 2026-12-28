@@ -1,93 +1,97 @@
-\<!-- ===================================================== -->
+ <!-- ================================================== -->
+<!--                  HERO BANNER                       -->
+<!-- ================================================== -->
 
-\<!--                    HERO SECTION                      -->
+<div align="center">
 
-\<!-- ===================================================== -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090E1A,35:312E81,70:6D28D9,100:0891B2&height=250&section=header&text=MONIRUL%20JIM&fontSize=75&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20MOBILE%20%7C%20WEB%20%7C%20BACKEND&descSize=16&descAlignY=58&animation=fadeIn"/>
 
-\<div align="center">
+<br/>
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,40:312E81,100:7C3AED&height=230&section=header&text=MONIRUL%20JIM&fontSize=68&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20MOBILE%20%7C%20WEB%20%7C%20BACKEND&descAlignY=58&descSize=15&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,40:312E81,100:7C3AED\&height=230\&section=header\&text=MONIRUL%20JIM\&fontSize=68\&fontColor=FFFFFF\&fontAlignY=38\&desc=SOFTWARE%20ENGINEER%20%7C%20MOBILE%20%7C%20WEB%20%7C%20BACKEND\&descAlignY=58\&descSize=15\&animation=fadeIn)"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=900&color=67E8F9&center=true&vCenter=true&width=850&lines=Building+Scalable+Digital+Products;React+Native+%7C+Flutter+%7C+Next.js;Node.js+%7C+FastAPI+%7C+Rust+%7C+Axum;Mobile+Apps+%7C+Web+Apps+%7C+SaaS;Turning+Ideas+Into+Real+Business+Solutions"/>
 
-\<br/>
+<br/><br/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=850&lines=Building+Scalable+Digital+Products;React+Native+%7C+Flutter+%7C+Next.js;Python+%7C+FastAPI+%7C+Rust+%7C+Axum;Turning+Business+Ideas+Into+Real+Solutions;Engineering+For+Performance+And+Long-Term+Value](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=21\&duration=3000\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=850\&lines=Building+Scalable+Digital+Products;React+Native+%7C+Flutter+%7C+Next.js;Python+%7C+FastAPI+%7C+Rust+%7C+Axum;Turning+Business+Ideas+Into+Real+Solutions;Engineering+For+Performance+And+Long-Term+Value)"/>
+<a href="https://github.com/Monirul-Jim">
+<img src="https://komarev.com/ghpvc/?username=Monirul-Jim&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS"/>
+</a>
+<a href="https://github.com/Monirul-Jim?tab=followers">
+<img src="https://img.shields.io/github/followers/Monirul-Jim?style=for-the-badge&color=2563EB&label=FOLLOWERS"/>
+</a>
+<a href="https://github.com/Monirul-Jim?tab=repositories">
+<img src="https://img.shields.io/github/stars/Monirul-Jim?style=for-the-badge&color=0891B2&label=TOTAL+STARS"/>
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<a href="[https://github.com/Monirul-Jim](https://github.com/Monirul-Jim)">
-\<img src="[https://komarev.com/ghpvc/?username=Monirul-Jim&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Monirul-Jim\&style=for-the-badge\&color=7C3AED\&label=PROFILE+VIEWS)"/>
-\</a>
-\<a href="[https://github.com/Monirul-Jim?tab=followers](https://github.com/Monirul-Jim?tab=followers)">
-\<img src="[https://img.shields.io/github/followers/Monirul-Jim?style=for-the-badge&color=2563EB&label=FOLLOWERS](https://img.shields.io/github/followers/Monirul-Jim?style=for-the-badge\&color=2563EB\&label=FOLLOWERS)"/>
-\</a>
-\<a href="[https://github.com/Monirul-Jim?tab=repositories](https://github.com/Monirul-Jim?tab=repositories)">
-\<img src="[https://img.shields.io/github/stars/Monirul-Jim?style=for-the-badge&color=0891B2&label=STARS](https://img.shields.io/github/stars/Monirul-Jim?style=for-the-badge\&color=0891B2\&label=STARS)"/>
-\</a>
+<a href="mailto:monirulislamjim3747@gmail.com">
+<img src="https://img.shields.io/badge/CONTACT%20ME-EMAIL-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://linkedin.com/in/monirul-jim">
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://github.com/Monirul-Jim">
+<img src="https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<a href="mailto\:monirulislamjim3747\@gmail.com">
-\<img src="[https://img.shields.io/badge/EMAIL-CONTACT%20ME-7C3AED?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-CONTACT%20ME-7C3AED?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-\</a>
-\<a href="[https://linkedin.com/in/monirul-jim](https://linkedin.com/in/monirul-jim)">
-\<img src="[https://img.shields.io/badge/LINKEDIN-CONNECT-2563EB?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-CONNECT-2563EB?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-\</a>
+<img src="https://img.shields.io/badge/Location-Bangladesh%20%F0%9F%87%A7%F0%9F%87%A9-334155?style=flat-square"/>
+<img src="https://img.shields.io/badge/Experience-4%2B%20Years-334155?style=flat-square"/>
+<img src="https://img.shields.io/badge/Focus-Software%20Engineering-334155?style=flat-square"/>
 
-\</div>
+</div>
 
 ---
 
-\<!-- ===================================================== -->
-
-\<!--                     ABOUT ME                          -->
-
-\<!-- ===================================================== -->
+<!-- ================================================== -->
+<!--                    ABOUT ME                         -->
+<!-- ================================================== -->
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Monirul Jim**, a Software Engineer from Bangladesh 🇧🇩 with 4+ years of software development experience.
+Hi! I'm **Monirul Jim**, a Software Engineer from Bangladesh 🇧🇩 with 4+ years of software development experience.
 
-I enjoy designing, developing, and delivering modern digital products — from cross-platform mobile applications and web platforms to backend services and scalable SaaS solutions.
+I specialize in building modern mobile applications, scalable web platforms, backend services, and business-oriented software solutions.
 
-My focus is not just writing code. I believe in understanding business requirements, solving real-world problems, and building software that remains reliable, maintainable, and valuable over time.
+I enjoy working across the entire development lifecycle — from understanding business requirements and designing architecture to development, testing, deployment, and continuous improvement.
 
-- 📱 Mobile Application Development with React Native, Expo & Flutter.
-- 🌐 Modern Web Development with React & Next.js.
-- ⚙️ Backend Engineering with Node.js, Python, FastAPI & Rust.
-- 🚀 API Development with Express.js, Django & Axum.
-- 🗄️ Database Integration and Data Management.
-- ☁️ DevOps, Docker, CI/CD & Application Deployment.
-- 🎯 Focused on performance, scalability, clean architecture & business value.
+- 📱 Building cross-platform applications with React Native, Expo & Flutter.
+- 🌐 Developing modern web applications using React & Next.js.
+- ⚙️ Building backend services with Node.js, Python, FastAPI & Rust.
+- 🚀 Exploring high-performance APIs with Rust & Axum.
+- 🗄️ Working with databases, authentication, and API integrations.
+- ☁️ Implementing Docker, CI/CD, and deployment workflows.
+- 🎯 Focused on scalable architecture, performance, and business value.
 
-> **My Philosophy:** Build solutions, not just features. Create value, not just software.
+> I don't just build applications. I build solutions designed to solve real problems and create long-term value.
 
 ---
 
-\<!-- ===================================================== -->
-
-\<!--                  WHAT I DO                            -->
-
-\<!-- ===================================================== -->
+<!-- ================================================== -->
+<!--                    WHAT I DO                        -->
+<!-- ================================================== -->
 
 ## 🚀 What I Do
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 📱 Mobile Development
+### 📱 Mobile Application Development
 
 - Android & iOS Applications
 - React Native & Expo
 - Flutter & Dart
+- State Management
 - Authentication Systems
-- Payment Integrations
-- Real-time Applications
+- REST API Integration
+- Real-time Features
 - Performance Optimization
 - App Store & Play Store Deployment
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### 🌐 Web Development
 
@@ -97,104 +101,112 @@ My focus is not just writing code. I believe in understanding business requireme
 - Admin Dashboards
 - Reusable UI Components
 - API Integration
-- Modern UI/UX Implementation
+- Modern UI/UX
 - Performance Optimization
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### ⚙️ Backend Engineering
 
 - Node.js & Express.js
 - Python & Django
-- FastAPI Development
+- FastAPI
 - Rust & Axum
 - RESTful API Development
 - Authentication & Authorization
 - Database Integration
-- Business Logic Implementation
+- Business Logic & Integrations
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### ☁️ DevOps & Deployment
 
 - Docker & Containerization
-- Git & GitHub Workflows
-- CI/CD Automation
+- Git & GitHub
 - GitHub Actions
+- CI/CD Workflows
 - Expo EAS Build & Update
-- Mobile Application Deployment
-- Testing & Release Management
-- Cloud Deployment Workflows
+- Application Release Management
+- Testing & Deployment
+- Cloud Infrastructure Concepts
 
-\</td> \</tr> \</table>
+</td>
+</tr>
+</table>
 
 ---
 
-\<!-- ===================================================== -->
+<!-- ================================================== -->
+<!--                   TECH STACK                        -->
+<!-- ================================================== -->
 
-\<!--                  TECH STACK                           -->
+## 🛠️ Technology Stack
 
-\<!-- ===================================================== -->
-
-## ⚡ Technology Stack
-
-\<div align="center">
+<div align="center">
 
 ### 📱 Mobile Development
 
-\<img src="[https://skillicons.dev/icons?i=react,flutter,dart&perline=8](https://skillicons.dev/icons?i=react,flutter,dart\&perline=8)"/>
-
-\<br/>
+<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white"/>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
 
 ### 🌐 Frontend Development
 
-\<img src="[https://skillicons.dev/icons?i=js,ts,react,nextjs,redux,html,css,tailwind,bootstrap&perline=9](https://skillicons.dev/icons?i=js,ts,react,nextjs,redux,html,css,tailwind,bootstrap\&perline=9)"/>
-
-\<br/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+<img src="https://img.shields.io/badge/NativeWind-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
 
 ### ⚙️ Backend Development
 
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,python,django,fastapi,rust&perline=8](https://skillicons.dev/icons?i=nodejs,express,python,django,fastapi,rust\&perline=8)"/>
+<img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white"/>
+<img src="https://img.shields.io/badge/Axum-Rust%20Framework-000000?style=for-the-badge&logo=rust&logoColor=white"/>
 
-\<br/>
+### 🗄️ Database & Services
 
-\<img src="[https://img.shields.io/badge/Axum-Rust%20Web%20Framework-000000?style=for-the-badge&logo=rust&logoColor=white](https://img.shields.io/badge/Axum-Rust%20Web%20Framework-000000?style=for-the-badge\&logo=rust\&logoColor=white)"/>
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
 
-\<br/>
+### ☁️ DevOps & Tools
 
-### 🗄️ Database & Backend Services
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
 
-\<img src="[https://skillicons.dev/icons?i=firebase,mongodb,postgres,mysql,redis&perline=8](https://skillicons.dev/icons?i=firebase,mongodb,postgres,mysql,redis\&perline=8)"/>
-
-\<br/>
-
-### ☁️ DevOps & Development Tools
-
-\<img src="[https://skillicons.dev/icons?i=docker,git,github,githubactions,linux,vscode,postman,figma&perline=8](https://skillicons.dev/icons?i=docker,git,github,githubactions,linux,vscode,postman,figma\&perline=8)"/>
-
-\<br/>\<br/>
-
-### 📦 Additional Tools & Ecosystem
-
-\<img src="[https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white](https://img.shields.io/badge/Expo-000020?style=for-the-badge\&logo=expo\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Redux%20Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white](https://img.shields.io/badge/Redux%20Toolkit-764ABC?style=for-the-badge\&logo=redux\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/NativeWind-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white](https://img.shields.io/badge/NativeWind-38BDF8?style=for-the-badge\&logo=tailwindcss\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/EAS%20Build-4630EB?style=for-the-badge&logo=expo&logoColor=white](https://img.shields.io/badge/EAS%20Build-4630EB?style=for-the-badge\&logo=expo\&logoColor=white)"/>
-
-\</div>
+</div>
 
 ---
 
-\<!-- ===================================================== -->
-
-\<!--                 FEATURED PROJECTS                      -->
-
-\<!-- ===================================================== -->
+<!-- ================================================== -->
+<!--                 FEATURED PROJECTS                    -->
+<!-- ================================================== -->
 
 ## 💼 Featured Projects
 
-I enjoy building software that solves real problems and creates meaningful value for users and businesses.
+I believe real-world projects demonstrate engineering skills better than technology lists.
 
 ### 🎓 Academy IMS
 
@@ -206,11 +218,11 @@ A real-world education management platform designed to help educational institut
 
 - Developed mobile application features from scratch.
 - Built reusable React Native and Expo components.
-- Integrated backend APIs and application workflows.
-- Worked on admission, student information, and payment-related features.
-- Focused on usability, maintainability, and performance.
+- Integrated backend APIs and academic workflows.
+- Worked on student information, admission, and payment-related features.
+- Improved application usability and performance.
 
-**Tech Stack:** React Native · Expo · TypeScript · Redux · REST APIs
+**Technology:** React Native · Expo · TypeScript · Redux · REST APIs
 
 🌐 [Visit Academy IMS](https://app.academyims.com)
 
@@ -220,18 +232,18 @@ A real-world education management platform designed to help educational institut
 
 **Social Networking Mobile Application**
 
-A social networking platform with community-focused features and modern mobile experiences.
+A social platform featuring community interactions and modern mobile experiences.
 
 **Key Contributions**
 
-- Developed the application from scratch.
+- Built application features from scratch.
 - Implemented Create Post, Ping, and Community Chat.
-- Translated Figma designs into application interfaces.
+- Converted Figma designs into application interfaces.
 - Worked on code reviews and application testing.
 - Optimized community chat performance.
-- Worked on Play Store and App Store release workflows.
+- Worked on Google Play and Apple App Store release workflows.
 
-**Tech Stack:** React Native · Expo · REST APIs
+**Technology:** React Native · Expo · REST APIs
 
 ---
 
@@ -239,7 +251,7 @@ A social networking platform with community-focused features and modern mobile e
 
 **Financial Technology & Payment Workflows**
 
-Practice projects exploring modern financial application architecture and user experiences.
+Practice projects exploring financial application experiences and backend integrations.
 
 **Explored Features**
 
@@ -250,143 +262,162 @@ Practice projects exploring modern financial application architecture and user e
 - Wallet and transaction concepts.
 - KYC-related user journeys.
 
-**Tech Stack:** React Native · Firebase · REST APIs
+**Technology:** React Native · Firebase · REST APIs
 
 ---
 
-\<!-- ===================================================== -->
+### 🧩 More Projects
 
-\<!--                 ENGINEERING PHILOSOPHY                 -->
+Explore my GitHub repositories for additional experiments, development projects, and technical explorations.
 
-\<!-- ===================================================== -->
+<div align="center">
 
-## 🧠 My Engineering Philosophy
+<a href="https://github.com/Monirul-Jim?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-I believe successful software development requires more than technical skills. It requires understanding the people and businesses behind the product.
-
-| Principle              | My Approach                                     |
-| ---------------------- | ----------------------------------------------- |
-| Business Understanding | Understand the client's goals and requirements. |
-| User Experience        | Build intuitive and user-friendly interfaces.   |
-| Architecture           | Design maintainable and scalable systems.       |
-| Performance            | Optimize real-world application performance.    |
-| Security               | Follow secure development practices.            |
-| Code Quality           | Write clean, reusable, and readable code.       |
-| Communication          | Maintain clear project communication.           |
-| Long-Term Value        | Plan for maintenance and future growth.         |
-
-### 🤝 How I Help Businesses
-
-- Transform business ideas into practical digital products.
-- Automate repetitive business operations.
-- Improve customer experience through technology.
-- Build scalable mobile and web applications.
-- Optimize existing software and workflows.
-- Support long-term maintenance and product evolution.
-
-**My goal is to build software that delivers measurable business value beyond the initial launch.**
+</div>
 
 ---
 
-\<!-- ===================================================== -->
+<!-- ================================================== -->
+<!--                 BUSINESS VALUE                       -->
+<!-- ================================================== -->
 
-\<!--                 GITHUB STATISTICS                      -->
+## 🤝 How I Create Business Value
 
-\<!-- ===================================================== -->
+I believe software should do more than work technically. It should help businesses grow, improve operations, and create better customer experiences.
 
-## 📊 GitHub Analytics
+| Business Goal | My Approach |
+|---|---|
+| Digital Transformation | Turn business ideas into digital products. |
+| Operational Efficiency | Automate repetitive business processes. |
+| Customer Experience | Build intuitive and user-friendly applications. |
+| Scalability | Design maintainable software architecture. |
+| Performance | Optimize applications and API workflows. |
+| Reliability | Apply testing and secure development practices. |
+| Long-Term Growth | Support continuous improvement and maintenance. |
 
-\<div align="center">
+### My Development Approach
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Monirul-Jim&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Monirul-Jim\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github\&include_all_commits=true)"/>
-
-\<img width="49%" src="[https://streak-stats.demolab.com?user=Monirul-Jim&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Monirul-Jim\&theme=tokyonight\&hide_border=true)"/>
-
-\<br/>
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Monirul-Jim&layout=compact&langs_count=10&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Monirul-Jim\&layout=compact\&langs_count=10\&theme=tokyonight\&hide_border=true)"/>
-
-\<img width="49%" src="[https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Monirul-Jim&theme=tokyonight&utcOffset=6](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Monirul-Jim\&theme=tokyonight\&utcOffset=6)"/>
-
-\</div>
+1. Understand the business requirements.
+2. Plan the architecture and technical solution.
+3. Build a clean and intuitive user experience.
+4. Develop reliable backend integrations.
+5. Test and optimize the application.
+6. Deploy and monitor the product.
+7. Improve the software as the business grows.
 
 ---
+
+<!-- ================================================== -->
+<!--                 GITHUB STATISTICS                    -->
+<!-- ================================================== -->
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Monirul-Jim&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"/>
+
+<img width="49%" src="https://streak-stats.demolab.com?user=Monirul-Jim&theme=tokyonight&hide_border=true"/>
+
+<br/><br/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Monirul-Jim&layout=compact&langs_count=10&theme=tokyonight&hide_border=true"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Monirul-Jim&theme=tokyonight&utcOffset=6"/>
+
+<br/><br/>
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Monirul-Jim&theme=tokyonight"/>
+
+</div>
+
+---
+
+<!-- ================================================== -->
+<!--               CONTRIBUTION GRAPH                     -->
+<!-- ================================================== -->
 
 ## 📈 Contribution Activity
 
-\<div align="center">
+<div align="center">
 
-\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Monirul-Jim&theme=tokyo-night&hide_border=true&area=true&custom_title=My%20GitHub%20Contribution%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=Monirul-Jim\&theme=tokyo-night\&hide_border=true\&area=true\&custom_title=My%20GitHub%20Contribution%20Activity)"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Monirul-Jim&bg_color=0D1117&color=67E8F9&line=7C3AED&point=FFFFFF&area=true&hide_border=true&custom_title=GitHub%20Contribution%20Graph"/>
 
-\</div>
+</div>
 
 ---
+
+<!-- ================================================== -->
+<!--                 GITHUB TROPHIES                      -->
+<!-- ================================================== -->
 
 ## 🏆 GitHub Achievements
 
-\<div align="center">
+<div align="center">
 
-\<img width="100%" src="[https://github-profile-trophy.vercel.app/?username=Monirul-Jim&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=7](https://github-profile-trophy.vercel.app/?username=Monirul-Jim\&theme=algolia\&no-frame=true\&no-bg=true\&margin-w=8\&column=7)"/>
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=Monirul-Jim&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=7"/>
 
-\</div>
+</div>
 
 ---
 
-\<!-- ===================================================== -->
-
-\<!--                 CURRENT FOCUS                         -->
-
-\<!-- ===================================================== -->
+<!-- ================================================== -->
+<!--                   CURRENT FOCUS                      -->
+<!-- ================================================== -->
 
 ## 🎯 Current Focus
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://img.shields.io/badge/System%20Design-1E293B?style=for-the-badge&logo=blueprint&logoColor=white](https://img.shields.io/badge/System%20Design-1E293B?style=for-the-badge\&logo=blueprint\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Cloud%20Architecture-1E293B?style=for-the-badge&logo=icloud&logoColor=white](https://img.shields.io/badge/Cloud%20Architecture-1E293B?style=for-the-badge\&logo=icloud\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Scalable%20SaaS-1E293B?style=for-the-badge&logo=serverless&logoColor=white](https://img.shields.io/badge/Scalable%20SaaS-1E293B?style=for-the-badge\&logo=serverless\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/DevOps-1E293B?style=for-the-badge&logo=docker&logoColor=2496ED](https://img.shields.io/badge/DevOps-1E293B?style=for-the-badge\&logo=docker\&logoColor=2496ED)"/>
+<img src="https://img.shields.io/badge/System%20Design-1E293B?style=for-the-badge&logo=blueprint&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cloud%20Architecture-1E293B?style=for-the-badge&logo=icloud&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scalable%20SaaS-1E293B?style=for-the-badge&logo=serverless&logoColor=white"/>
+<img src="https://img.shields.io/badge/DevOps-1E293B?style=for-the-badge&logo=docker&logoColor=2496ED"/>
 
-\</div>
+</div>
 
 ---
 
-\<!-- ===================================================== -->
-
-\<!--                 CONNECT                               -->
-
-\<!-- ===================================================== -->
+<!-- ================================================== -->
+<!--                   CONNECT                            -->
+<!-- ================================================== -->
 
 ## 📬 Let's Connect
 
-\<div align="center">
+<div align="center">
 
-I'm always interested in discussing software engineering, product development, business solutions, and opportunities to build meaningful digital products.
+I'm always interested in connecting with developers, founders, businesses, and teams who want to build meaningful digital products.
 
-\<br/>
+<br/>
 
-\<a href="mailto\:monirulislamjim3747\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-\</a>
+<a href="mailto:monirulislamjim3747@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-\<a href="[https://github.com/Monirul-Jim](https://github.com/Monirul-Jim)">
-\<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
+<a href="https://github.com/Monirul-Jim">
+<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-\<a href="[https://linkedin.com/in/monirul-jim](https://linkedin.com/in/monirul-jim)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-\</a>
+<a href="https://linkedin.com/in/monirul-jim">
+<img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-**Open to Remote Opportunities · Freelance Projects · Technical Collaboration**
+<img src="https://img.shields.io/badge/Open%20To-Remote%20Opportunities-16A34A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Open%20To-Freelance%20Projects-7C3AED?style=for-the-badge"/>
 
-\<br/>
+<br/><br/>
 
-### 💜 Thanks for Visiting!
+### 💜 Thanks for Visiting My Profile!
 
 *"Great software doesn't just solve today's problems. It creates opportunities for tomorrow."*
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,40:312E81,100:7C3AED&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,40:312E81,100:7C3AED\&height=130\&section=footer)"/>
+<br/>
 
-\</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090E1A,35:312E81,70:6D28D9,100:0891B2&height=140&section=footer"/>
+
+</div>
